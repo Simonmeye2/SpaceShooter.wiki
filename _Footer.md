@@ -1,1 +1,1 @@
-SpaceShooter Game Description-- Simon Meyer
+SpaceShooter Game Description -- Simon Meyer
