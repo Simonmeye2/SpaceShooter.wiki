@@ -10,5 +10,5 @@ SpaceShooter is a game created to give joy to all kinds of gamers with challengi
 
 
 ### Future plans for the game
-
+My future plans for this game is to add a wave function and make it more fun and easy to use for the player because this game is too hard and it is unsure friendly as seen in my video.
 
