@@ -1,6 +1,4 @@
-# SpaceShooter #
-
-![](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=Untitled%20Diagram.drawio#R5Vldb5swFP01eezEZ5I%2BtlnWbGq7Spm0aC%2BVAw64MVxmTD7662eDHUJIM6q1Cc1eCBwb43vO8eWadOxBtLphKAnvwMe0Yxn%2BqmN%2F7lhWr2%2BJowTWBeDYRgEEjPgFZJbAmDxjBepuGfFxWunIASgnSRX0II6xxysYYgyW1W4zoNWnJijANWDsIVpHfxKfhwXad40SH2EShPrJpqFaIqQ7KyANkQ%2FLLcgeduwBA%2BDFWbQaYCq507wU9315oXUzMYZj3uSGJ%2FvOfBoN4etzdD95vDQ853F6oUZJ%2BVoHjH0Rv7oExkMIIEZ0WKLXDLLYx3JUQ1yVfW4BEgGaAnzCnK%2BVmCjjIKCQR1S11meupwEZ89Q8fk24MzK%2FJfPZM8om95PRj9jV05Vz3LpRxXuDIcKcrUUHhiniZFHVECkrBJt%2Bm1sfgIipWIZyratFVKY1tdx6CI5YgLm6q%2BRcnGxNo4RyJfarcijMBaKZCqEmU1WEZUg4HicoJ28pFmJDwheYcbw6SKVqtS6rlGhGluWiMLXTw60F0TVeJr9C22s5smocjYUqvEaUiI9X2Ug5gzkeAAUmkBhiaeoZoXQHQpQEsbj0BGtY4NeSLSJSw5VqiIjv5ytiH%2F1Vgd5AAduuKtCrK%2BDsEcB6NwGcv7u01cnEVq%2BTfC0fCtR%2B66zzT7zb7UsOprmTL7unzg6m%2B8HN6TQ0Z7u82SAlHP3F1WudN7sf3JtuQ286rfJmg4xwbG86bgNvmketqj66N83Lpm91t1Xu1PM%2BRLyuP2%2FRFNMHSAknIOvQKXAO0Z4ClcOOZ8UeNJGDRatA7tY%2FTVFKvE8s3ziXJbBV1sBFrax3vvkQhWaWVJYIlXOB3PepI6z%2BqXO1flhFli7N6YJ8y1jq0%2F2dgW64KGi6Eh16yapsE2eB%2FL0DYSgZlwjLMiLIUnmJYj%2F%2FUCC%2FCWwaWR6mZXiUeHP9cBFM8fxiuJpVzmbX4%2FTdaorcY4njbnvqm%2FOxEuyBohjz9HzFsHfr%2FJOLUf8K8Nrl2d23PMceMLkgA8BCTiNLxGGayfHITIYPmWzEEhC8iyMls63%2BPizj%2F26lmrvFzMnNUd8pX80kU6I6CJFUbaZS6zWkZ7xqd4WxjVML08JSfFNqtKf06NVYuskzzlw4DstC4QZFMul8X0hPn6t7beto7hWX5d8xxbf88j8te%2FgH)// image link
+# SpaceShooter
 
 SpaceShooter is a game created to give joy to all kinds of gamers with challenging tasks such as beating the waves of planets or beating the boss with only a limited amount of missiles and the laser that can instantly decrease the amount of HP (Hitpoints) you have.
 
@@ -12,6 +10,20 @@ This video is a video I tested and I became aware of faults such as I don't have
 
 ### Future plans for the game
 My future plans for this game is to add a wave function and make it more fun and easy to use for the player because this game is too hard and it is unsure friendly as seen in my video.
+
+### Implications of my Game :
+ 
+*  Law Implication:
+I got some of my images from pixabay, free svg images and I also used the usage right settings on google to find copyright free images. This obeyed the relevant laws of copyright images because I used free copyright images.
+
+* End User Implication:
+My game does what the user need if they want to enjoy a Space invaders type game it doesn't have much reading aspects to it but what it has will help the user understand, this game appeals to the demographic / audience such as people that likes to play games or people that just want to get free of boredom. This is relevant to the End User implication because it supports all these factors .
+
+* Functionalities Implication: 
+My game works well but it has some faults to it such as the boss doesn't have a function to shoot and the plans for the boss level didn't go as planned so the boss level is a bugged level and that is in poor quality, it loedes fase  when start button is pressed and every image that I used workes. This is relevant to the functionalities implication because there are bullet points of the functionalities implication that my game supports.
+
+* Future Proofing Implication:
+My game supports only one bullet point of the Future proofing implication that includes that my game can be expanded and that it  also can be improved to a higher standard to be playable and also enjoyable for any gamer.
 
 
 
